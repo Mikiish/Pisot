@@ -29,6 +29,6 @@ fi
 export PATH="$PWD/.lean/bin:$PATH"
 export MATHLIB_CACHE_DIR="$PWD/.lake/mathlib-cache"
 lean --version
-mapfile -t imports < <(awk '/^import Mathlib\./ {print $2}' Pisot.lean)
+mapfile -t imports < <(awk '/^import Mathlib\./ {print $2}' src/Pisot.lean)
 lake exe cache get "${imports[@]}"
 lake build Pisot

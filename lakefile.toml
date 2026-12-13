@@ -1,5 +1,6 @@
 name = "pisot"
 defaultTargets = ["Pisot"]
+srcDir = "src"
 
 [[require]]
 name = "mathlib"

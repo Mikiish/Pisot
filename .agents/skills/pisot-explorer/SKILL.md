@@ -5,7 +5,7 @@ description: Distribuer et réunir des pistes de recherche dans Pisot lorsque de
 
 # Organiser une exploration
 
-Écrire d’abord l’implication recherchée et repérer dans `Recherche.md` la réduction déjà connue. Déléguer les questions dont la réponse peut changer la suite du raisonnement. Pour une simple vérification locale, travailler directement.
+Écrire d’abord l’implication recherchée et repérer dans `notes/Recherche.md` la réduction déjà connue. Déléguer les questions dont la réponse peut changer la suite du raisonnement. Pour une simple vérification locale, travailler directement.
 
 | Question confiée | Rôle | Réglage |
 |---|---|---|
