@@ -142,7 +142,7 @@ Si \(u=0\), l'annulation des trois restes suivants de (5) annulerait les deux mi
 
 La persistance des remontées multiplicatives à des rangs arbitrairement grands exclurait la décroissance finale des modules. **La persistance de la marge additive** exclurait \(r_n\to0\) pour ces mêmes entiers, puisqu'un reste à un des trois rangs témoins dépasserait \(1/100\) en valeur absolue. La fréquence sur les six blocs calculés ne démontre ni l'une ni l'autre persistance.
 
-Depuis le dossier Pisot, la commande `python cribler_remontees.py` reproduit le tableau. [Programme](cribler_remontees.py)
+Depuis le dossier Pisot, la commande `python3 cribler_remontees.py` reproduit le tableau. [Programme](cribler_remontees.py)
 
 ## Classification de l'alternance aux bases algébriques
 

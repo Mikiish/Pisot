@@ -62,9 +62,9 @@ Au poids 16, un autre calcul certifie \(\delta_{16}\ge2^{-78}\). On a \(a_{109}<
 
 Les deux vérifications se reproduisent par
 
-~~~powershell
-python -B -X utf8 cribler_poids_boyd.py --poids 14 --exposant 62
-python -B -X utf8 cribler_poids_boyd.py --poids 16 --exposant 78
+~~~sh
+python3 -B -X utf8 cribler_poids_boyd.py --poids 14 --exposant 62
+python3 -B -X utf8 cribler_poids_boyd.py --poids 16 --exposant 78
 ~~~
 
 ## Extension par un certificat de réseau
@@ -101,15 +101,11 @@ En particulier, dans la dernière ligne, \(525^2+1051^2=1\,380\,226<1\,383\,423\
 
 **Cas d’un rapport de Salem.** Si \(\theta\) était de Salem, le certificat antérieur impose que son polynôme minimal réciproque soit de degré \(2d\ge150\,142\). Son poids serait **au moins 36**. En effet, avec un poids total au plus 35, le préfixe strictement avant le centre aurait un poids au plus 17. Son module en \(z\) serait supérieur à \(2^{-1600}\) par le résultat ordinaire. Le reste aurait un module au plus \(35(20/33)^d<2^{-1600}\), puisque \(d\ge75\,071\). La possibilité d’un nombre de Salem de poids et de degré plus grands demeure. [Certificat antérieur sur le degré](Degre-des-rapports.md)
 
-Le calcul des cinq réseaux se reproduit sur ce poste avec Python 3.13 et la copie de python-flint 0.9.0 utilisée pour la vérification.
+Le calcul des cinq réseaux a été vérifié avec Python 3.13 et python-flint 0.9.0. Pour le reproduire sous Linux, créer un environnement virtuel à la racine du dépôt puis y installer la dépendance.
 
-~~~powershell
-$env:PYTHONPATH = Join-Path $env:TEMP 'codex-boyd-llldeps'
-python -B -X utf8 cribler_reciproques_boyd.py
-~~~
-
-Sur une installation neuve, la commande suivante fournit la dépendance dans ce même dossier.
-
-~~~powershell
-python -m pip install --target (Join-Path $env:TEMP 'codex-boyd-llldeps') python-flint==0.9.0
+~~~sh
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install python-flint==0.9.0
+python3 -B -X utf8 cribler_reciproques_boyd.py
 ~~~

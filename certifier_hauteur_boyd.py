@@ -2,21 +2,12 @@
 
 import argparse
 from fractions import Fraction
-from importlib.util import find_spec
 from math import ceil, floor
-from pathlib import Path
-import sys
-from tempfile import gettempdir
 from time import perf_counter
 
-from certifier_annuli_multiplicateurs_boyd import theta_bracket
-
-if find_spec("flint") is None:
-    local_flint = Path(gettempdir()) / "codex-boyd-llldeps"
-    if local_flint.is_dir():
-        sys.path.insert(0, str(local_flint))
-
 from flint import fmpz_mat
+
+from certifier_annuli_multiplicateurs_boyd import theta_bracket
 from cribler_reciproques_boyd import minimum_gram_schmidt_carre
 
 

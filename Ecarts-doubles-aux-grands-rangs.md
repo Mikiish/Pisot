@@ -37,7 +37,7 @@ permet de descendre à partir de \(|e_b|<1/2\), avec \(b=65536+48+112+2\). À ch
 \]
 On vérifie que les deux bornes donnent le même arrondi à chaque pas. Les défauts \(f_k=c_{k+1}-\beta c_k+2e_{n+k}\) sont ensuite encadrés sur la même grille, puis les courbures sur la grille de dénominateur \(G^2\). Le programme ne rejette un départ que lorsque la borne inférieure du module dépasse le seuil prescrit pour la courbure. Pour chacun des trois derniers départs du tableau, un second calcul applique l'encadrement rationnel \((2u_{b+1}\pm1)/(2u_b)\) directement aux entiers \(z_k\) et confirme le premier rang de rejet. [Programme du certificat](verifier_ecarts_doubles_aux_grands_rangs.js)
 
-```powershell
+```sh
 node verifier_ecarts_doubles_aux_grands_rangs.js 512 65536 48
 node verifier_ecarts_doubles_aux_grands_rangs.js 0 512 48
 ```

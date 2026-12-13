@@ -79,4 +79,4 @@ Les rapports $a_{n+1}/a_n$ restent supérieurs à $3$ par la récurrence. Ainsi 
 
 Sur les deux autres germes, les comptages portent sur un préfixe fini. Un moyen d'exclure un germe serait de prouver qu'un même pas **fixe** échoue infiniment souvent. Exclure un germe porte sur les arrondis et le multiplicateur associés à ce germe.
 
-Depuis le dossier du projet, la commande `python .\cribler_pas.py --j-max 12` reproduit les blocs $j=0,\ldots,12$. Le programme vérifie les premiers indices par un second calcul en fractions exactes. [Crible en arithmétique entière](cribler_pas.py)
+Depuis le dossier du projet, la commande `python3 cribler_pas.py --j-max 12` reproduit les blocs $j=0,\ldots,12$. Le programme vérifie les premiers indices par un second calcul en fractions exactes. [Crible en arithmétique entière](cribler_pas.py)

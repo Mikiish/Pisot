@@ -32,8 +32,8 @@ La somme \(f_n\) des sept lignes vérifie
 \]
 Pour les rangs \(1\) à \(1000\), le programme vérifie exactement la borne \(491/1000\) pour la somme calculée aux centres. La différence avec le mode aux vraies racines est majorée par \(\delta/(1-\rho)\) fois la somme des valeurs absolues des poids, puisque \(|\gamma^n-c^n|\le n\delta\rho^{n-1}\le\delta/(1-\rho)\). Cette erreur est inférieure à \(1/10000\). Au-delà du rang \(1000\), le majorant géométrique est \((549737/100000)\rho^{1001}<491/1000\). Le certificat vérifie ces bornes en fractions et contrôle aussi \(|f_0-\theta^2|\) aux deux extrémités de l'encadrement de \(\theta\).
 
-```powershell
-python -B -X utf8 verifier_predecesseur_de_boyd.py
+```sh
+python3 -B -X utf8 verifier_predecesseur_de_boyd.py
 ```
 
 ## Construction des arrondis et du prédécesseur

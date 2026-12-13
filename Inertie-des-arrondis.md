@@ -103,7 +103,7 @@ Le calcul donne les triplets $(n_+,n_-,n_0)$ du Hankel entier par élimination s
 
 Entre les tailles 1 et 128 incluses, $E(14,23)$ a trois tailles singulières, $9,11,12$, avec inerties $(4,4,1),(5,5,1),(5,6,1)$. Le rang et les signes sont exacts pour chaque taille calculée. L'hypothèse asymptotique $r_n\to0$ ne se déduit pas de ces données.
 
-~~~powershell
-py -3 -X utf8 -B crible_inertie.py --tailles 8 9 11 12 16 32 64 128 --verifier-jusqua 64
-py -3 -X utf8 -B crible_inertie.py --germe 14 23 --tailles (1..128) --verifier-jusqua 16
+~~~sh
+python3 -X utf8 -B crible_inertie.py --tailles 8 9 11 12 16 32 64 128 --verifier-jusqua 64
+python3 -X utf8 -B crible_inertie.py --germe 14 23 --tailles $(seq 1 128) --verifier-jusqua 16
 ~~~

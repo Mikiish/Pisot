@@ -38,7 +38,7 @@ Les trois filtres laissent **1 969 967** valeurs de \(A\) et **5 081 715** coupl
 
 Les arrondis, les comparaisons et les termes des trajectoires sont calculés en entiers `BigInt`. La commande s'exécute depuis le dossier du projet. [Programme du certificat](verifier_diviseurs_de_triplets_boyd.js)
 
-```powershell
+```sh
 node verifier_diviseurs_de_triplets_boyd.js
 ```
 
@@ -67,7 +67,7 @@ Pour chaque \(1\le h\le H\), le programme calcule la seule suite \(z\) possible 
 
 Pour établir l'unicité du voisin, supposons que trois hauteurs soient ordonnées. Si leur diamètre est \(\le H\), les trois écarts appartiennent à la liste, et le plus grand est somme des deux autres. C'est impossible car \(u_{j+1}>2u_j\). Dans l'autre configuration, la hauteur du milieu a deux voisins à distance \(\le H\), de part et d'autre. La différence des suites aux deux extrémités est alors \(z_n=u_{i+n}+u_{j+n}\) pour \(0\le i\le j\le19\), après avoir éventuellement échangé \(i,j\). Pour chacun des 210 couples, le calcul trouve un rang \(n\le15\) où cette somme viole (1) aux contenus \((2,2)\). Cela exclut également cette configuration. [Certificat entier des écarts et des sommes de queues](verifier_ecarts_de_contenus_boyd.js)
 
-```powershell
+```sh
 node verifier_ecarts_de_contenus_boyd.js
 ```
 
@@ -128,8 +128,8 @@ Au rapport exact \(\beta\) de \(E(7,15)\), si \(a,a+h,\ldots,a+Kh\in S_g\), avec
 \]
 La borne est uniforme en \(a,h,g,K\). Le crible du degré, exécuté avec la commande ci-dessous, donne un degré au moins égal à \(44324\) si \(\beta\) est de Pisot ou de Salem. Il utilise le pivot \(s=16392\), la borne simple \(3952\) pour \(p=16073\), et la borne agrégée \(44324\). [Certificat du degré](cribler_degre.py) · [Preuve du crible](Degre-des-rapports.md)
 
-```powershell
-python -B cribler_degre.py --germe 7 15 --p-max 16384 --minorant 2
+```sh
+python3 -B cribler_degre.py --germe 7 15 --p-max 16384 --minorant 2
 ```
 
 En effet, les différences de deux voisins de la progression donnent une même suite d'entiers \(z_n\), avec \(z_0=h\) et \(|z_{n+1}-\beta z_n|<1/(gK)\). Cela résulte de la propagation des secondes différences nulles, puis de la comparaison des extrémités. Par sommation, \(z_n=\nu\beta^n+O(1/[gK(\beta-1)])\), où \(|\nu-h|\le1/[gK(\beta-1)]\). Hors Pisot et Salem, la minoration publiée des multiplicateurs à tolérance constante donne \(gK\ll_\beta 1+\sqrt{\log(h+2)}\), et donc (3). Si \(\nu\le1\), un décalage d'un nombre borné de rangs permet d'appliquer la même minoration à un multiplicateur \(>1\), car \(\nu>1/2\). [Propagation des progressions et déterminant des premières fenêtres libres](Ecarts-entre-hauteurs-normalisees.md#la-longueur-dune-progression-dépend-de-sa-raison) · [Decomps-Guilloux et Grandet-Hugot, corollaire 5.1](https://doi.org/10.4064/aa-50-2-155-170) · [Forme quantitative utilisée](Espacement-des-multiplicateurs-persistants.md)

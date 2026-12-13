@@ -3,7 +3,7 @@
 Les degrés testés sont <= 233 pour les réciproques ou antiréciproques
 de poids <= 33 et <= 116 pour les polynômes ordinaires de poids <= 17.
 Le calcul donne la borne |P(1/theta)| > 2^-1600 dans ces plages.
-Installer python-flint puis lancer python cribler_reciproques_boyd.py.
+Installer python-flint puis lancer python3 cribler_reciproques_boyd.py.
 La réduction de réseau propose une base. Toutes les vérifications sont
 entières, y compris les comparaisons des longueurs de Gram-Schmidt.
 """

@@ -76,8 +76,8 @@ Entre deux valeurs successives de \(q\) pour lesquelles un bord \(2^j q\) traver
 \]
 Pour \(L\) puissance de deux, tous les changements sur \([1/2,1]\) sont sur la grille de pas \(1/(2L)\). En effet, pour les bords \(2^j q\) avec \(j\le1\) la relation \(2^jq=k/L\) donne un multiple de ce pas. Pour \(j\ge2\) ces bords ont déjà atteint 2. Le programme calcule la convolution aux nœuds, interpole aux bords de chaque bloc, compare aux sommets intérieurs et somme exactement la queue géométrique. Les profils ont été trouvés numériquement. Leur vérification utilise uniquement des entiers et des fractions. [Poids et certificat reproductible](crible_poids_dyadiques.py)
 
-~~~powershell
-py -3 -X utf8 -B crible_poids_dyadiques.py
+~~~sh
+python3 -X utf8 -B crible_poids_dyadiques.py
 ~~~
 
 ## Tous les filtres polynomiaux et les innovations rationnelles

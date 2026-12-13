@@ -74,6 +74,6 @@ Soient \(\theta,\lambda\) le rapport et le multiplicateur du germe \(E(7,15)\), 
 
 Le calcul s'est achevé en 85 secondes sur 65 280 rangs avec les entiers de Python. Pour \(H=32\), le quotient \(u_{n+H}^2/u_{n+2H}\) approche \(\lambda\theta^n\) à \(2^{-H}+2^{-2H-1}\) près. Comme \(|r_n|\le1/2\), le critère signé se ramène au franchissement de \(1/6\) par \(r_n\) muni du signe de parité approprié. Les encadrements rationnels ont décidé les trois comparaisons à chaque rang. Par exemple la plage de 34 petits restes dans le dernier bloc commence à \(42146\), celle de six sinus \(\ge1/2\) pour la base négative commence à \(42780\). Ces observations portent sur une base déterminée dont l'appartenance à l'ensemble de mesure pleine de (1) reste inconnue. [Preuve de l'encadrement](Sommes-signees-sur-un-chemin-d-arrondis.md#un-test-à-valeurs-algébriques-pour-le-germe-de-boyd) · [Calcul et premiers rangs témoins](certifier_plages_boyd.py)
 
-~~~powershell
-python -B -X utf8 certifier_plages_boyd.py --min-j 8 --max-j 15
+~~~sh
+python3 -B -X utf8 certifier_plages_boyd.py --min-j 8 --max-j 15
 ~~~

@@ -162,8 +162,8 @@ Au départ \(n\), un Hankel de parités inversible de taille \(h\) impose \(t_{1
 
 Ces intervalles se recouvrent ou se touchent sans lacune jusqu'au-delà de \(65\,536\). Pour \(N>65\,536\) le terme \(N\) suffit. La commande de reproduction depuis le dossier du projet est
 
-~~~powershell
-python verifier_complexite_lineaire_boyd.py --cout-binaire 65536
+~~~sh
+python3 verifier_complexite_lineaire_boyd.py --cout-binaire 65536
 ~~~
 
 Les \(65\,601\) parités calculées en arithmétique entière, dans l'ordre et à raison d'un octet \(0\) ou \(1\) par terme, ont pour empreinte SHA-256

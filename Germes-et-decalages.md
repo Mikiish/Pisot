@@ -91,8 +91,8 @@ Puisque \(0<p,q\le s=R^{-h}\), le rationnel \(z_{n,h}=A^2/C\) approche \(\lambda
 
 Pour tous \(1\le |p|\le32,\ d\ge1\) entiers, les mêmes témoins pour \(|p|\) donnent \(\|(p/d)\lambda\theta^n\|_{\mathbb Z}>1/(4d)\), car \(\|dt\|_{\mathbb Z}\le d\|t\|_{\mathbb Z}\). Ainsi la portée en dénominateur est illimitée sur ces fenêtres. Pour exclure une orbite à ce multiplicateur, il suffirait de prouver que de tels témoins existent à une infinité de rangs pour le numérateur considéré. Les fréquences du préfixe et les résultats de Boyd ne donnent pas cette infinité. [Programme du certificat](cribler_multiples_boyd.py)
 
-~~~powershell
-python -B -X utf8 cribler_multiples_boyd.py --debut 512 --fin 32768 --pas 48 --multiple-max 32 --fenetre 32
+~~~sh
+python3 -B -X utf8 cribler_multiples_boyd.py --debut 512 --fin 32768 --pas 48 --multiple-max 32 --fenetre 32
 ~~~
 
 **Vérification Lean.** Les théorèmes \(\texttt{Pisot.backward_prediction_error_eq}\) et \(\texttt{Pisot.abs_backward_prediction_le_of_ratio_le}\) vérifient l’identité réelle et la majoration \(B(2s+s^2)\) sous \(c>0,\ b\ge0,\ 0\le q\le s,\ b/c\le s,\ |b-qX|,|c-X|\le B\). Les décomptes viennent de l’exécution du programme Python. [Déclarations Lean](Pisot.lean)
@@ -179,8 +179,8 @@ En effet, le terme correctif dans (1) est \(O(\theta^{-n})\), puisque \(u_n=\lam
 
 Il n'y a aucune égalité sur ces comparaisons. En particulier, pour chacun des pas testés, **toute fenêtre de \(16\) départs** contenue dans le domaine comporte un écart strictement supérieur à \(1/4\). La preuve d'une telle assertion à des rangs arbitrairement grands pour chaque pas fixé serait de nature différente. [Programme en arithmétique entière](verifier_decalages_innovations_boyd.py)
 
-~~~powershell
-python verifier_decalages_innovations_boyd.py --debut 512 --fin-exclue 16384 --pas-max 32
+~~~sh
+python3 verifier_decalages_innovations_boyd.py --debut 512 --fin-exclue 16384 --pas-max 32
 ~~~
 
 ## Un multiple homocline en base de Pisot et les demi-entiers

@@ -135,6 +135,6 @@ On a pris \(c=30\) pour tester la même suite rationnelle aux trois premiers. Le
 
 Pour \(E(5,17)\), la récurrence \(a_{n+2}=4a_{n+1}-2a_n\) est certifiée dans le projet. À chaque précision du tableau, la paire d'état au début du suffixe minimal se répète exactement après la période trouvée, donc ces douze minima valent aussi pour le mot infini. Pour \(E(7,15)\), le calcul ne décide pas la périodicité finale. [Récurrence certifiée](Pisot.lean) · [Programme et paramètres](verifier_periodes_innovations_boyd.py)
 
-~~~powershell
-python -X utf8 verifier_periodes_innovations_boyd.py --longueur 16384 --coefficient 30
+~~~sh
+python3 -X utf8 verifier_periodes_innovations_boyd.py --longueur 16384 --coefficient 30
 ~~~

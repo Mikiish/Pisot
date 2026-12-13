@@ -93,8 +93,8 @@ avec constante absolue. Si \(L(P)R_I\ge1\), on utilise directement \(2/\omega_I\
 
 Commande reproductible depuis le dossier du projet :
 
-~~~powershell
-python certifier_bloc_degre.py --decalage 160 --bits 1024
+~~~sh
+python3 certifier_bloc_degre.py --decalage 160 --bits 1024
 ~~~
 
 Pour une base algébrique et une véritable orbite avec \(r_n\to0\), le théorème publié de Pisot–Vijayaraghavan donne une base de Pisot. Sous cette hypothèse, (5) exclut aussi toutes les bases algébriques du degré indiqué. Un bloc fini de degré exclu grand reste compatible avec un exemple de degré supérieur. Une convergence conditionnelle exigerait, à paramètres fixés, des blocs excluant chaque degré. [Kwapisz, théorème 1](https://math.montana.edu/jarek/documents/papers/pisotthm.pdf) · [Critère dyadique utilisé dans le projet](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)

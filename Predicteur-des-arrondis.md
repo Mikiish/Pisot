@@ -81,8 +81,8 @@ Voici une vérification directe. Les équations normales du minimum sont \(b_j=-
 
 La commande suivante contrôle indépendamment chaque \(D_N\) pour \(1\le N\le64\) par élimination de Bareiss sur \(I+L_N L_N^\top\). La monotonie propage la borne inférieure à toute taille ultérieure. Les encadrements supérieurs portent uniquement sur les tailles affichées. [Crible exact](crible_predictif.py)
 
-~~~powershell
-py -3 -X utf8 -B crible_predictif.py --rangs 16 64 256 --verifier-jusqua 64
+~~~sh
+python3 -X utf8 -B crible_predictif.py --rangs 16 64 256 --verifier-jusqua 64
 ~~~
 
 **Vérifié en Lean.** À partir de (4) et des deux valeurs initiales, \(\texttt{Pisot.three_not_dvd_of_sum_sq_recurrence}\) démontre \(3\nmid D_N\) pour tout \(N\). Le lien entre (4) et le problème de minimisation, ainsi que le critère asymptotique, sont établis sur papier. [Déclaration Lean](Pisot.lean)

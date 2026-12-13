@@ -89,11 +89,11 @@ Le calcul majore et minore \(\theta_0\) entre deux réduites obtenues par les pa
 
 L'optimalité à \(K=18\) admet un témoin individuel. Pour \(J=32\) et \(t=2554124466787/2199023255552\), les dix-huit distances des rangs \(32\) à \(49\) sont toutes au plus \(99/1000\), par encadrement rationnel. Les départs qui admettent un témoin à \(K=17\) sont exactement \(29,30,32\). Sur la plage plus courte, \(J=20,\ t=261639193/134217728\) donne quatorze distances au plus \(99/1000\). Le script vérifie les bornes supérieures et produit des témoins rationnels au plus petit horizon qui échoue. Les commandes de recherche de témoins sortent avec le code 1 quand l'énoncé uniforme testé échoue.
 
-~~~powershell
-python certifier_excursions_fibonacci.py --max-j 32 --max-k 18 --intersections
-python certifier_excursions_fibonacci.py --max-j 32 --max-k 17 --intersections --scan-all
-python certifier_excursions_fibonacci.py --max-j 24 --max-k 14 --intersections
-python certifier_excursions_fibonacci.py --max-j 24 --max-k 13 --intersections --scan-all
+~~~sh
+python3 certifier_excursions_fibonacci.py --max-j 32 --max-k 18 --intersections
+python3 certifier_excursions_fibonacci.py --max-j 32 --max-k 17 --intersections --scan-all
+python3 certifier_excursions_fibonacci.py --max-j 24 --max-k 14 --intersections
+python3 certifier_excursions_fibonacci.py --max-j 24 --max-k 13 --intersections --scan-all
 ~~~
 
 Il reste ouvert ici d'obtenir des excursions pour une infinité de départs tendant vers l'infini à cette interception précise. [Certificat en arithmétique entière](certifier_excursions_fibonacci.py)

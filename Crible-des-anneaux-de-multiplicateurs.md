@@ -61,8 +61,8 @@ Le calcul sur les \(2^{26}-2^{10}=67\,107\,840\) premiers entiers donne ainsi le
 \]
 L'horizon \(25\) est optimal dans cette formulation. Par exemple \(s=522571931775354579/34359738368\), de premier arrondi \(15208845\), satisfait les 25 contraintes des rangs \(0,\ldots,24\), avec \(q=0\). L'inégalité (2) impose aussi, au même rang et pour chacun des signes de la base, \(|\sin(\pi\mu(\pm\theta)^n)|>\sin(\pi/10)\). Une excursion dans cet intervalle fini est compatible avec la convergence du terme général sur une queue ultérieure. [Programme du certificat](certifier_annuli_multiplicateurs_boyd.py)
 
-~~~powershell
-python -B -X utf8 certifier_annuli_multiplicateurs_boyd.py --min-j 10 --max-j 25
+~~~sh
+python3 -B -X utf8 certifier_annuli_multiplicateurs_boyd.py --min-j 10 --max-j 25
 ~~~
 
 **Comparaison métrique au même seuil.** Prenons \(2<a<b<\sqrt{10}-1\), par exemple \(a=2{,}12\) et \(b=2{,}14\), de sorte que le rapport de Boyd appartient à cet intervalle. Pour presque toute base \(\beta\in[a,b]\) et tout \(0<\gamma<\log(a/2)\), dès que \(d\) est assez grand, aucun \(s\in[H_0,\exp(\gamma d)]\) ne reste à distance \(\le1/10\) des entiers sur tous les rangs \(0,\ldots,d\). Le seuil \(H_0\) dépend seulement du compact.
@@ -89,9 +89,9 @@ permet d'encadrer le vecteur entier \((q,qv_1-Ba_{d-1},\ldots,qv_d-Ba_0)\), où 
 \]
 pour \(\theta_-\) borne inférieure. Ce vecteur est dans le réseau de base \((1,v_1,\ldots,v_d)\), \(Be_1,\ldots,Be_d\), avec \(e_j\) les axes des \(d\) dernières coordonnées. Le programme utilise LLL pour trouver une meilleure base. Il vérifie sur les entiers la transformation unimodulaire et calcule les longueurs de Gram–Schmidt au carré par rapports de mineurs principaux. Leur minimum minore au carré la norme de tout vecteur non nul du réseau, en prenant son dernier coefficient non nul dans la base ordonnée. Pour chacune des deux lignes du tableau, ce minimum dépasse strictement \(R^2\). Le rapport vaut plus de \(1{,}0004\) pour la première et plus de \(1{,}0032\) pour la seconde, avec des comparaisons rationnelles exactes. Plusieurs degrés et échelles ont été essayés. Ces \(d\) sont des horizons suffisants. [Vérificateur](certifier_hauteur_boyd.py) · [Calcul des mineurs et dépendance python-flint](Relations-de-poids-borne.md#extension-par-un-certificat-de-réseau)
 
-~~~powershell
-python -B -X utf8 certifier_hauteur_boyd.py --rho 1/50 --height-bits 36 --degree 26 --scale-extra 4
-python -B -X utf8 certifier_hauteur_boyd.py --rho 1/100 --height-bits 72 --degree 42 --scale-extra 5
+~~~sh
+python3 -B -X utf8 certifier_hauteur_boyd.py --rho 1/50 --height-bits 36 --degree 26 --scale-extra 4
+python3 -B -X utf8 certifier_hauteur_boyd.py --rho 1/100 --height-bits 72 --degree 42 --scale-extra 5
 ~~~
 
 **Limite de cette méthode.** La forme euclidienne donnée par le rayon ci-dessus inclut aussi des vecteurs de première coordonnée nulle. En particulier, dès que \(d\) est assez grand à \(B\rho\) grand et \(\rho\) fixé, \(R\ge B\), alors que le réseau contient \(Be_1\). Même avant ce seuil, le minimum des longueurs de Gram–Schmidt est au plus leur moyenne géométrique \(B^{d/(d+1)}\). Avec \(B\to\infty\), le rayon est au moins \(\sqrt{Q^2+d(B\rho-1)^2}\). La comparaison ne peut donc pas produire des certificats de cette forme à hauteur non bornée pour une tolérance fixe, même en faisant varier \(d\) et \(B\). En effet, si \(R<B\) et \(B\rho\ge2\), il faut déjà \(d<4/\rho^2\). À \(d\) borné, \(R\ge B\rho-1\) finit par dépasser \(B^{d/(d+1)}\). Le critère de rareté (1) reste disponible pour des exclusions qui utilisent la forme réelle du domaine admissible.

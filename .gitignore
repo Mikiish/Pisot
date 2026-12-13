@@ -1,2 +1,5 @@
 /.lake/
+/.lean/
+/.lean-install.*/
+/.venv/
 __pycache__/

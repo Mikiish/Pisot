@@ -1,6 +1,6 @@
 """Certificat exact de distance simultanée aux entiers pour le germe E(7,15).
 
-Lancer « python certifier_motifs_boyd.py » pour les quatre plages inclusives.
+Lancer « python3 certifier_motifs_boyd.py » pour les quatre plages inclusives.
 D_n est le minimum des distances à Z de somme_i h_i lambda theta^(n+i),
 pour les triplets non nuls de {-1,0,1}^3. Ce calcul concerne le multiplicateur
 canonique du germe et des plages finies.

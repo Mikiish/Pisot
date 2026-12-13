@@ -75,8 +75,8 @@ Ainsi, pour chacun des deux signes \(\chi\), la convergence de la série à \((\
 \]
 Pour reproduire le contrôle, lancer depuis Pisot la commande ci-dessous. Le choix du bloc et son oscillation finie n'imposent aucune conclusion sur les rangs arbitrairement grands.
 
-~~~powershell
-python -B certifier_bloc_signe_boyd.py
+~~~sh
+python3 -B certifier_bloc_signe_boyd.py
 ~~~
 
 Écrivons \(v_n=u_{n+1}/u_n\). On a \(|v_{j+1}-v_j|\le1/(2u_{j+1})\) par l'arrondi. Avant une première chute sous \(2\), on aurait \(u_j\ge7\cdot2^j\), donc la variation cumulée jusqu'à la chute incluse serait \(\le1/14\). Puisque \(v_0=15/7\), ceci exclut toute chute et minore les rapports par \(29/14\). La somme sur la queue donne \(|v_n-\theta|\le1/(2u_n)\), puis \(|u_n-\lambda\theta^n|\le 1/2\) par sommation géométrique. Pour \(H=40,\ q=2^{-H}\), il en découle

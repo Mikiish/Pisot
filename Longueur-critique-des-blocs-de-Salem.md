@@ -105,8 +105,8 @@ En effet, écrivons \(\zeta_i=e^{i\phi_i}\) avec \(0<\phi_i<\pi\), \(c_i=\mu_i\z
 \]
 Le quotient est au moins \(327062182/10^{12}\). Après soustraction de \(|\mu^*|\theta^{-n}\), il reste au moins \(304131872/10^{12}\) pour \(n\ge14\). Pour \(0\le n<14\), le minimum des quatorze maxima est compris entre \(1696469131/10^{12}\) et \(1696469132/10^{12}\). Les traces initiales sont des entiers exacts et l'encadrement du terme principal est rationnel. Ainsi les paires arbitrairement petites et le plancher sur chaque triplet portent sur la même ordonnée, sans valeur non explicitée de \(\rho_\theta\). [Certificat rationnel reproductible](certifier_fenetres_salem.py)
 
-~~~powershell
-python -B -X utf8 certifier_fenetres_salem.py
+~~~sh
+python3 -B -X utf8 certifier_fenetres_salem.py
 ~~~
 
 Ces petits blocs apparaissent le long d'une orbite dont le terme général de la série de sinus fait aussi des excursions arbitrairement tardives. Pour les petits multiplicateurs au sens de \(A_\theta(\rho_\theta)\), (4) donne en outre un plancher sur chaque bloc de \(r+1\) termes. Pour appliquer un crible analogue aux bases transcendantes, il reste à établir un plancher sur chaque germe pertinent par des moyens qui n'utilisent pas la trace algébrique.

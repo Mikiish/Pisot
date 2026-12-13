@@ -127,9 +127,9 @@ Le calcul par facettes donne aussi des certificats non nuls pour \(\theta=\pi\).
 \]
 Les entiers de différence jusqu'au rang 7 sont \(5,16,50,157,493,1549,4866,15287\). Le programme encadre \(\pi\) par la formule de Machin et la série alternée de l'arctangente, puis utilise des boîtes intérieures et extérieures à données rationnelles avant d'intégrer. Il traite aussi un rapport rationnel de contrôle, auquel la conclusion d'équidistribution pour une base transcendante ne s'applique pas. [Programme de calcul exact](verifier_correlation_zonotope.py)
 
-~~~powershell
-python verifier_correlation_zonotope.py --theta pi --rho 1/20 --h 5 --length 7
-python verifier_correlation_zonotope.py --theta pi --rho 1/20 --h 5 --length 8
+~~~sh
+python3 verifier_correlation_zonotope.py --theta pi --rho 1/20 --h 5 --length 7
+python3 verifier_correlation_zonotope.py --theta pi --rho 1/20 --h 5 --length 8
 ~~~
 
 ## Un critère équivalent avec une seule tolérance

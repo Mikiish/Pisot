@@ -51,15 +51,15 @@ Pour \(-20\le n\le21\), le programme choisit l'entier le plus proche du milieu d
 
 **Calcul fini reproduit sous Python**, depuis le dossier du projet.
 
-~~~powershell
-python -X utf8 crible_energie.py
+~~~sh
+python3 -X utf8 crible_energie.py
 ~~~
 
 L'arbre a \(1\,595\) nœuds, \(798\) feuilles et atteint la profondeur \(20\). Toutes les feuilles sont exclues. La minoration commune \(1{,}000079097\) est arrondie vers le bas. Avec les exposants \(-10,\ldots,27\), le contrôle à \(3/2\) donne au moins \(1{,}002873596\). Le contrôle à la base de Pisot \(2\) laisse subsister un intervalle de multiplicateurs, conformément à (1). Aucune de ces vérifications n'est formalisée en Lean.
 
-~~~powershell
-python -X utf8 crible_energie.py --intervalle 3/2 3/2 --rangs -10 27
-python -X utf8 crible_energie.py --intervalle 2 2 --profondeur 8
+~~~sh
+python3 -X utf8 crible_energie.py --intervalle 3/2 3/2 --rangs -10 27
+python3 -X utf8 crible_energie.py --intervalle 2 2 --profondeur 8
 ~~~
 
 ## Pourquoi le même test est coûteux pour \(E(10,219)\)

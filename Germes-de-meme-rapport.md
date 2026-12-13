@@ -52,7 +52,7 @@ En particulier \(\theta_*\) est l'unique rapport réalisé dans toute la boîte 
 
 Le [programme de vérification](verifier_germes_meme_rapport.js) parcourt les \(16\,777\,216\) valeurs initiales. Si \(\theta'\in J=[J_-,J_+]\) est un rapport possible, le successeur de \(A\) appartient à \([R(J_-A),R(J_+A)]\) par (1). Dans le calcul, ces deux extrémités coïncident pour chaque départ. Le successeur ainsi fixé, la règle de Boyd construit les termes nécessaires aux 25 contraintes suivantes, aux rangs \(n=0,\ldots,24\). Pour chaque paire \((a_n,a_{n+1})\), on impose que \([J_-a_n,J_+a_n]\) rencontre \([a_{n+1}-1/2,a_{n+1}+1/2]\). Ces contraintes sont nécessaires individuellement pour tout rapport dans la boîte. Le programme exclut tous les départs sauf ceux qui sont déjà réalisés par l'original, ce qui donne aussi le sens réciproque. Les comparaisons se font par produits croisés exacts en `BigInt`, y compris aux extrémités. Le résultat porte sur les rapports des suites engendrées par la règle de Boyd dès les deux valeurs initiales testées.
 
-```powershell
+```sh
 node verifier_germes_meme_rapport.js
 ```
 

@@ -207,6 +207,6 @@ En effet, à départ fixé \(N\), les termes du filtre pour lesquels \(n+jh\ge X
 
 Le calcul donne un obstacle fini pour ces degrés et ces fenêtres. Le passage à des fenêtres arbitrairement tardives reste ouvert, y compris pour un seul module fixé. [Programme de calcul exact, ordre linéaire et contrôle récurrent](verifier_complexite_lineaire_boyd.py)
 
-~~~powershell
-python -B verifier_complexite_lineaire_boyd.py --length 4096
+~~~sh
+python3 -B verifier_complexite_lineaire_boyd.py --length 4096
 ~~~

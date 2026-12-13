@@ -75,15 +75,25 @@ Pour la suite $E(7,15)$ issue de $u_0=7$ et $u_1=15$, [la note sur les décalage
 **Calcul exact sur une plage finie.** Pour chacun des pas de $1$ à $32$, toute fenêtre de $16$ départs consécutifs dans $512\le n<16384$ contient au moins un indice tel que $|I_{n+t}-I_n|>1/4$. Ce calcul ne tranche pas la question de la limite. On peut le reproduire à la racine du dépôt avec le [script Python](verifier_decalages_innovations_boyd.py).
 
 ~~~sh
-python verifier_decalages_innovations_boyd.py
+python3 verifier_decalages_innovations_boyd.py
 ~~~
 
 ## Vérification dans Lean
 
 [Pisot.lean](Pisot.lean) formalise notamment la convergence absolue pour $|x|<1$, la convergence vers zéro de l'erreur d'arrondi $I_n$ pour une orbite à restes tendant vers zéro et un [critère de convergence à une autre ordonnée](Recherche.md#construction-à-une-autre-ordonnée). La [liste des résultats formalisés](Recherche.md#résultats-vérifiés-par-lean) précise quelles étapes des démonstrations sont vérifiées dans Lean.
 
-La commande suivante vérifie les preuves avec les versions de Lean et de Mathlib fixées par [lean-toolchain](lean-toolchain) et [lakefile.toml](lakefile.toml).
+Sous Linux x86_64, lancer [Installer-Lean.sh](Installer-Lean.sh) depuis la racine du dépôt avec Bash, Git, curl, tar et zstd disponibles.
 
 ~~~sh
-lake build Pisot
+./Installer-Lean.sh
 ~~~
+
+Le script vérifie l’empreinte SHA-256 de l’archive de Lean, installe Lean et Lake dans `.lean/`, récupère les dépendances dans `.lake/` et compile `Pisot.lean`. Les versions sont fixées par [lean-toolchain](lean-toolchain) et [lake-manifest.json](lake-manifest.json). Les deux dossiers locaux sont ignorés par Git.
+
+Pour recompiler ensuite depuis la racine, sans modifier le `PATH` du terminal, lancer la commande suivante.
+
+~~~sh
+.lean/bin/lake build Pisot
+~~~
+
+Si Lake est déjà dans le `PATH` avec la version requise, la commande équivalente est `lake build Pisot`.

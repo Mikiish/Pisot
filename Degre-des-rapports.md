@@ -60,9 +60,9 @@ Le reste centré de $a_{s+p}-a_{s+1}$ modulo $pa_s$ fournit une minoration ratio
 
 Pour reproduire ces calculs depuis le dossier du projet, exécuter les commandes suivantes.
 
-~~~powershell
-python -B -X utf8 .\cribler_degre.py --p-max 32768 --germe 14 23
-python -B -X utf8 .\cribler_degre.py --p-max 16384 --germe 10 219
+~~~sh
+python3 -B -X utf8 cribler_degre.py --p-max 32768 --germe 14 23
+python3 -B -X utf8 cribler_degre.py --p-max 16384 --germe 10 219
 ~~~
 
 À $P=4096$, le maximum des deux minorations vaut $2$ pour $E(5,17)$, de degré connu $2$, et $3$ pour $E(14231,24507)$, de degré connu $4$. Boyd a déjà exclu que le rapport de $E(14,23)$ soit de Pisot, tous degrés confondus. Pour ce germe, le certificat contraint donc le degré d'un éventuel nombre de Salem. [Boyd, 1977, §3, pp. 96–97](https://matwbn.icm.edu.pl/ksiazki/aa/aa32/aa32110.pdf#page=5)
