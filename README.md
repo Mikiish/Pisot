@@ -31,7 +31,7 @@ Par exemple, pour $x=2$, on retrouve les ordonnées $y=\pi m/2^N$ avec $m\in\mat
 
 ## Deux questions distinctes
 
-Écrivons $\lambda\theta^n=a_n+r_n$, où $a_n$ est un entier le plus proche de $\lambda\theta^n$. Avec $\chi=\operatorname{sgn}(x)$, on a exactement
+Écrivons $\lambda\theta^n=a_n+r_n$, où $a_n$ est un entier le plus proche de $\lambda\theta^n$. Notons $\chi$ le signe de $x$. On a alors
 
 $$
 s_n=\sin(yx^n)=\chi^n(-1)^{a_n}\sin(\pi r_n).
@@ -48,18 +48,24 @@ Le [critère quadratique de Pisot](Recherche.md#théorèmes-publiés) explique p
 
 Les résultats suivants sont démontrés **sur papier** dans les notes du dépôt.
 
-- **Énergie et changements de signe.** Si $\theta$ est transcendant et $s_n\to0$, la [borne d'énergie sur les blocs dyadiques](Energie-dyadique-ponderee.md) donne
+### Énergie et changements de signe
 
-  $$
-  \limsup_{j\to\infty}\sum_{2^j\le n<2^{j+1}}s_n^2
-  \ge \frac{2000\pi^2}{5387\,\theta^4}.
-  $$
+Si $\theta$ est transcendant et $s_n\to0$, la [borne d'énergie sur les blocs dyadiques](Energie-dyadique-ponderee.md) donne
 
-  Si la série converge, le critère de Cauchy impose que la somme sur chaque intervalle de signe constant devienne petite. Pour conserver autant d'énergie, le nombre de [changements de signe par bloc](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) doit donc être non borné.
+$$
+\limsup_{j\to\infty} \sum_{2^j \le n < 2^{j+1}} s_n^2
+\ge \frac{2000\pi^2}{5387\theta^4}.
+$$
 
-- **Une sous-série qui détecte la convergence absolue.** On construit un [ensemble calculable d'indices](Test-par-sous-serie.md) de densité nulle, commun à tous les couples $(x,y)$. Dès que $s_n\to0$, la série complète converge absolument si et seulement si les sommes partielles sur ces seuls indices sont bornées.
+Si la série converge, le critère de Cauchy impose que la somme sur chaque intervalle de signe constant devienne petite. Pour conserver autant d'énergie, le nombre de [changements de signe par bloc](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) doit donc être non borné.
 
-- **Construire d'autres ordonnées.** Si une orbite transcendante vérifiait $r_n=O(n^{-1/2})$, on obtiendrait [une infinité d'ordonnées](Hauteurs-et-modules-de-Cauchy.md) donnant une convergence conditionnelle simultanément en $x=\theta$ et $x=-\theta$. L'existence d'une telle orbite reste ouverte.
+### Une sous-série qui détecte la convergence absolue
+
+On construit un [ensemble calculable d'indices](Test-par-sous-serie.md) de densité nulle, commun à tous les couples $(x,y)$. Dès que $s_n\to0$, la série complète converge absolument si et seulement si les sommes partielles sur ces seuls indices sont bornées.
+
+### Construire d'autres ordonnées
+
+Si une orbite transcendante vérifiait $r_n=O(n^{-1/2})$, on obtiendrait [une infinité d'ordonnées](Hauteurs-et-modules-de-Cauchy.md) donnant une convergence conditionnelle simultanément en $x=\theta$ et $x=-\theta$. L'existence d'une telle orbite reste ouverte.
 
 ## Un test concret sur les suites de Boyd
 
