@@ -30,7 +30,7 @@ $$
 \tag{2}
 $$
 
-À précision de Cauchy fixée, un rang $O(d^3)$ suffit pour toute la famille. On peut en outre obtenir $\gg T^\alpha$ tels multiplicateurs positifs dans chaque anneau $[T,2T]$ assez grand, avec $\alpha>0$, $d\asymp\log T$ et des bornes de même forme. La prémisse d'existence de l'orbite critique reste ouverte. [Énergie des orbites critiques](Energie-sur-chaque-queue.md) · [Critère quadratique de Pisot](Recherche.md#théorèmes-publiés)
+À précision de Cauchy fixée, un rang $O(d^3)$ suffit pour toute la famille. On peut en outre obtenir $\gg T^\alpha$ tels multiplicateurs positifs dans chaque anneau $[T,2T]$ assez grand, avec $\alpha>0$, $d\asymp\log T$ et des bornes de même forme. La prémisse d'existence de l'orbite critique reste ouverte. [Énergie des orbites critiques](Energie-sur-chaque-queue.md) · [Critère quadratique de Pisot](../Recherche.md#théorèmes-publiés)
 
 ## Quantification à pas variable
 
@@ -116,7 +116,7 @@ $$
 
 Son module est au plus $4\ell_{d,M}$ pour $V\ge U\ge M$. La borne $|\sin(2\pi h)-2\pi h|\le (2\pi)^3|h|^3/6$ et (5) démontrent (2). Ce contrôle de tous les sous-intervalles assure la convergence dans l'ordre naturel. Pour $M\ge \tau d^3$, le second terme de (2) est au plus $A^3\tau^{-q}$ et le premier est majoré par $BA\sqrt{\log(2+\tau)/\tau}$. Les deux tendent vers zéro avec $\tau$, indépendamment de $d$.
 
-Pour chaque $\mu\ne0$ ainsi obtenu, $`\sum_n\|\mu\theta^n\|_{\mathbb Z}^2=\infty`$ par le critère publié de Pisot et la transcendance de $\theta$. Comme $|h_n|\le\delta<1/2$ et $h_n\to0$, on a $`\sin^2(2\pi h_n)\asymp |h_n|^2`$ sur la queue. Les carrés des sinus divergent donc aux deux abscisses, ce qui exclut la convergence absolue. La convention $y=2\pi\mu$ fait disparaître exactement l'entier. À $y=\pi\mu$, la parité de cet entier intervient dans le terme signé. [Critère publié et rôle du signe de la base](Recherche.md#théorèmes-publiés)
+Pour chaque $\mu\ne0$ ainsi obtenu, $`\sum_n\|\mu\theta^n\|_{\mathbb Z}^2=\infty`$ par le critère publié de Pisot et la transcendance de $\theta$. Comme $|h_n|\le\delta<1/2$ et $h_n\to0$, on a $`\sin^2(2\pi h_n)\asymp |h_n|^2`$ sur la queue. Les carrés des sinus divergent donc aux deux abscisses, ce qui exclut la convergence absolue. La convention $y=2\pi\mu$ fait disparaître exactement l'entier. À $y=\pi\mu$, la parité de cet entier intervient dans le terme signé. [Critère publié et rôle du signe de la base](../Recherche.md#théorèmes-publiés)
 
 ## Comptage dans chaque anneau
 

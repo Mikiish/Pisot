@@ -104,7 +104,7 @@ $$
 
 Pour $P_0=1$, chaque bloc de sinus s'annule exactement. Pour $P_1=2X-1$, les blocs de $P_1(S)r$ sont $w_m(2,3,-4,-3,2)$. Leurs termes ont somme nulle et la somme de leurs cubes vaut $-48w_m^3$. Le bloc des sinus vaut donc $`8\pi^3w_m^3+O(w_m^5)`$, et la série diverge. Pourtant $P_0$ et $P_1$ ont les mêmes réductions modulo $2$ et modulo $X-1$. Les restes sont de l'ordre du seuil cubique et ne sont pas dans $\ell^3$.
 
-Les zéros aux rangs $0$ et $5$ forceraient $\theta^5\in\mathbb Q$ pour une réalisation par une orbite commune. Comme les restes tendent vers zéro, une telle base algébrique serait de Pisot et les erreurs décroîtraient géométriquement. Le témoin fixe donc la limite de la classification analytique sans contrôle cubique et laisse ouverte son extension à une véritable orbite. [Cas algébrique du théorème de Pisot](Recherche.md#théorèmes-publiés)
+Les zéros aux rangs $0$ et $5$ forceraient $\theta^5\in\mathbb Q$ pour une réalisation par une orbite commune. Comme les restes tendent vers zéro, une telle base algébrique serait de Pisot et les erreurs décroîtraient géométriquement. Le témoin fixe donc la limite de la classification analytique sans contrôle cubique et laisse ouverte son extension à une véritable orbite. [Cas algébrique du théorème de Pisot](../Recherche.md#théorèmes-publiés)
 
 ## Phase affine et demi-phase
 

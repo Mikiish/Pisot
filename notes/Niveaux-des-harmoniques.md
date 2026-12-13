@@ -125,7 +125,7 @@ $$
 \sum_{n\ge0}a_nz^n=\frac{\lambda}{1-\theta z}-F_r(z)
 $$
 
-est méromorphe de caractéristique bornée dans le disque. Sa série de Taylor a des coefficients entiers, donc le théorème de Cantor la rend rationnelle. Le critère de Kronecker la rend rationnelle sur $\mathbb Q$, et son pôle $1/\theta$ impose l'algébricité de $\theta$. L'hypothèse $r_n\to0$ donne alors le caractère de Pisot. Réciproquement, pour une orbite homocline de base de Pisot, la décroissance géométrique des $r_n$ donne $`F_1,F_2\in H^1`$. [Cantor, *Power series with integral coefficients*, théorème 1](https://www.ias.edu/sites/default/files/Cantor%20-%20Power%20series%20with%20integral%20coefficients.pdf#page=4) · [Classification des multiplicateurs](Recherche.md#théorèmes-publiés)
+est méromorphe de caractéristique bornée dans le disque. Sa série de Taylor a des coefficients entiers, donc le théorème de Cantor la rend rationnelle. Le critère de Kronecker la rend rationnelle sur $\mathbb Q$, et son pôle $1/\theta$ impose l'algébricité de $\theta$. L'hypothèse $r_n\to0$ donne alors le caractère de Pisot. Réciproquement, pour une orbite homocline de base de Pisot, la décroissance géométrique des $r_n$ donne $`F_1,F_2\in H^1`$. [Cantor, *Power series with integral coefficients*, théorème 1](https://www.ias.edu/sites/default/files/Cantor%20-%20Power%20series%20with%20integral%20coefficients.pdf#page=4) · [Classification des multiplicateurs](../Recherche.md#théorèmes-publiés)
 
 ## Un témoin factoriel pour les modulations d'ordre fini
 

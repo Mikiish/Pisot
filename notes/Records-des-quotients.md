@@ -39,7 +39,7 @@ $$
 r_n=\theta^{-(N-n)}r_N-\sum_{j=n}^{N-1}\theta^{-(j-n+1)}d_j.
 $$
 
-Globalement $H\in\ell^p$ équivaut donc à $r\in\ell^p$, l'autre sens venant de $H\le|d|$. En particulier $\sum H_n^2$ diverge en base transcendante, par le critère quadratique de Pisot. Si les $a_n$ sont les arrondis canoniques d'une orbite dont les distances tendent vers zéro, $\sum H_n^2<\infty$ équivaut au caractère de Pisot de la base. Pour une suite d'arrondi de Boyd quelconque, le test porte sur le reste de la suite donnée. Une translation entière de cette suite peut changer le résultat. [Critères de Pisot](Recherche.md#théorèmes-publiés) · [Translations des germes](Germes-et-decalages.md#nombre-exact-de-germes-pour-une-orbite-homocline)
+Globalement $H\in\ell^p$ équivaut donc à $r\in\ell^p$, l'autre sens venant de $H\le|d|$. En particulier $\sum H_n^2$ diverge en base transcendante, par le critère quadratique de Pisot. Si les $a_n$ sont les arrondis canoniques d'une orbite dont les distances tendent vers zéro, $\sum H_n^2<\infty$ équivaut au caractère de Pisot de la base. Pour une suite d'arrondi de Boyd quelconque, le test porte sur le reste de la suite donnée. Une translation entière de cette suite peut changer le résultat. [Critères de Pisot](../Recherche.md#théorèmes-publiés) · [Translations des germes](Germes-et-decalages.md#nombre-exact-de-germes-pour-une-orbite-homocline)
 
 ## Test fini et innovations de différence
 

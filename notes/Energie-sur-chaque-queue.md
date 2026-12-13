@@ -73,7 +73,7 @@ $$
 \ \ge\ \frac{\pi H}{A}.
 $$
 
-La condition de Cauchy impose $\omega_M\to0$. Un tel point conditionnel devrait donc avoir $K_M/\sqrt M\to\infty$ sur **tous** ces blocs. Ceci laisse ouverte la convergence signée à l'ordonnée $\pi\lambda$. En revanche $r_n=O(n^{-1/2})$ entraîne $r\in\ell^3$. Si une telle orbite transcendante existe, le critère télescopique du projet donnerait une convergence conditionnelle à l'ordonnée déplacée $2\pi\lambda(\theta-1)$ pour la base positive $\theta$. [Critère à l'ordonnée déplacée](Recherche.md#construction-à-une-autre-ordonnée)
+La condition de Cauchy impose $\omega_M\to0$. Un tel point conditionnel devrait donc avoir $K_M/\sqrt M\to\infty$ sur **tous** ces blocs. Ceci laisse ouverte la convergence signée à l'ordonnée $\pi\lambda$. En revanche $r_n=O(n^{-1/2})$ entraîne $r\in\ell^3$. Si une telle orbite transcendante existe, le critère télescopique du projet donnerait une convergence conditionnelle à l'ordonnée déplacée $2\pi\lambda(\theta-1)$ pour la base positive $\theta$. [Critère à l'ordonnée déplacée](../Recherche.md#construction-à-une-autre-ordonnée)
 
 ## Une borne ponctuelle avec un départ proportionnel à la largeur
 

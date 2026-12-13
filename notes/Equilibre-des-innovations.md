@@ -76,7 +76,7 @@ $$
 
 En effet, en posant $u=\theta^l$, la correction sommable est $`(a_{n+h}-t a_n)(a_{n+l}-u a_n)/a_n`$ et l'opérateur agissant sur $-r$ est $(S^h-t)(S^l-u)$. Après multiplication par $tu$, le noyau inverse a pour poids $t^{-i}u^{-j}$ au décalage $ih+jl$ pour $i,j\ge0$. Son poids à l'origine est $1$ et son premier moment est fini, de sorte que (3) et (4) s'appliquent. Ainsi, pour chaque $h$ tel que $\theta^h>2$, on peut choisir $l$ fixé assez grand pour assurer l'oscillation des deux signes avec une masse divergente en cas de convergence conditionnelle.
 
-Les estimations sur les sommes signées sont des déductions sur papier. L'identité d'innovation à pas égal et la limite $e_n\to0$ ont des vérifications séparées dans le projet. La condition de Cauchy utilisée en (4) est l'hypothèse supplémentaire qui distingue ce test de la question générale de Pisot–Vijayaraghavan. [Identité et test d'arrondi à pas variable](Pas-diagonal.md) · [Énoncés Lean vérifiés](Recherche.md#résultats-vérifiés-par-lean)
+Les estimations sur les sommes signées sont des déductions sur papier. L'identité d'innovation à pas égal et la limite $e_n\to0$ ont des vérifications séparées dans le projet. La condition de Cauchy utilisée en (4) est l'hypothèse supplémentaire qui distingue ce test de la question générale de Pisot–Vijayaraghavan. [Identité et test d'arrondi à pas variable](Pas-diagonal.md) · [Énoncés Lean vérifiés](../Recherche.md#résultats-vérifiés-par-lean)
 
 ## Un critère de Cauchy en arithmétique rationnelle
 

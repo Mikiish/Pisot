@@ -152,7 +152,7 @@ M\le \exp(AK)}}
  \frac1K\sum_{M<j\le M+K}|L_{2j+1}|=+\infty . \tag{6}
 $$
 
-Sous la seconde hypothèse, l'infimum s'étend à **tous** les $M\ge0$. En particulier (6) s'appliquerait à un point de convergence conditionnelle à l'ordonnée $y$ satisfaisant l'une de ces hypothèses. En effet, pour $|x|>1$ algébrique en valeur absolue, la tendance vers zéro du terme non trivial implique une base de Pisot et la convergence absolue à cette même ordonnée. [Classification aux bases algébriques](Recherche.md#théorèmes-publiés)
+Sous la seconde hypothèse, l'infimum s'étend à **tous** les $M\ge0$. En particulier (6) s'appliquerait à un point de convergence conditionnelle à l'ordonnée $y$ satisfaisant l'une de ces hypothèses. En effet, pour $|x|>1$ algébrique en valeur absolue, la tendance vers zéro du terme non trivial implique une base de Pisot et la convergence absolue à cette même ordonnée. [Classification aux bases algébriques](../Recherche.md#théorèmes-publiés)
 
 **Passage aux impaires.** Pour $k=2h+1$, écrivons $`\sin(ku)=\sin(u)\,G_k(\sin^2u)`$. La somme géométrique donne
 

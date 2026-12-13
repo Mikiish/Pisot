@@ -109,7 +109,7 @@ $$
       \ \ge\ \frac{\pi^2}{12(h_d+1)\theta^4 C^2}.
 $$
 
-En effet, (2) s'applique sur $I_j$, avec des erreurs de bord $o(1)$. La [borne de Hankel sur les blocs dyadiques](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) appliquée à $w$ donne $`\limsup_j\sum_{I_j}w_n^2\ge 1/(3\theta^4)`$. Sur $I_j$ on a $|s_n|^2\le(C+o(1))^2/2^j$. Ce résultat dyadique utilise uniquement la borne de Hankel sur un bloc et vaut indépendamment de l'hypothèse cumulative de (3).
+En effet, (2) s'applique sur $I_j$, avec des erreurs de bord $o(1)$. La [borne de Hankel sur les blocs dyadiques](../Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) appliquée à $w$ donne $`\limsup_j\sum_{I_j}w_n^2\ge 1/(3\theta^4)`$. Sur $I_j$ on a $|s_n|^2\le(C+o(1))^2/2^j$. Ce résultat dyadique utilise uniquement la borne de Hankel sur un bloc et vaut indépendamment de l'hypothèse cumulative de (3).
 
 ## Lire le signe du reste sur un déterminant entier
 

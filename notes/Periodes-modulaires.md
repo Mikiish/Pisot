@@ -27,7 +27,7 @@ $$
 \left(\frac{mT_m}{m-1}\right)^{(m-1)/2}.
 $$
 
-De plus $T_m=o(m)$, car chaque $r_n^2$ a un poids au plus $1$ dans $T_m$ et $`\sum_{n<2m}r_n^2=o(m)`$. [Preuve de la borne de Hankel et critère de Kronecker](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)
+De plus $T_m=o(m)$, car chaque $r_n^2$ a un poids au plus $1$ dans $T_m$ et $`\sum_{n<2m}r_n^2=o(m)`$. [Preuve de la borne de Hankel et critère de Kronecker](../Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)
 
 Plus généralement, supposons $`b_k+t_k\le C_p p^{k/\alpha}`$ pour un $\alpha>0$. Pour la ligne $i$, choisissons $`k_i=\max(0,\lfloor\alpha\log_p(i/C_p)\rfloor)`$ si $i\ge1$, et $k_0=0$. Lorsque $k_i\ge1$, soustrayons la ligne $`i-t_{k_i}`$ à la ligne $i$. Comme $`i-t_{k_i}\ge b_{k_i}`$, tous les coefficients obtenus sont divisibles par $p^{k_i}$. En traitant les lignes dans l'ordre décroissant on utilise toujours les lignes initiales. Le déterminant est conservé, donc
 

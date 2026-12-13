@@ -22,7 +22,7 @@ $$
 
 Ainsi $L=2$ teste simultanément les deux signes de l'abscisse et **toutes** ces ordonnées. À l'ordonnée $\pi\lambda Q(\theta)$, le masque vaut $`\chi^n(-1)^{(Q(S)a)_n}`$. L'énoncé sur les masques s'applique si sa période finale divise le $L$ choisi. L'identité arithmétique pour les ordonnées utilise les coefficients entiers de $Q$. Le passage aux coefficients algébriques dans (1) concerne la suite abstraite. Sa réalisation comme suite d'erreurs d'une orbite géométrique demeure une condition arithmétique supplémentaire.
 
-Le modèle appartient à $\ell^s$ pour chaque $s>3$. À toute vitesse $O(n^{-1/3-\varepsilon})$, la sommabilité cubique donne au contraire la convergence des sinus des différences premières en télescopant le terme linéaire. L'exemple décrit donc exactement ce qui peut arriver au seuil $O(n^{-1/3})$ si l'on retient la vitesse des erreurs, la condition (2) et les changements d'ordonnée à coefficients entiers. [Critère de changement d'ordonnée et sa preuve Lean](Recherche.md#résultats-vérifiés-par-lean)
+Le modèle appartient à $\ell^s$ pour chaque $s>3$. À toute vitesse $O(n^{-1/3-\varepsilon})$, la sommabilité cubique donne au contraire la convergence des sinus des différences premières en télescopant le terme linéaire. L'exemple décrit donc exactement ce qui peut arriver au seuil $O(n^{-1/3})$ si l'on retient la vitesse des erreurs, la condition (2) et les changements d'ordonnée à coefficients entiers. [Critère de changement d'ordonnée et sa preuve Lean](../Recherche.md#résultats-vérifiés-par-lean)
 
 ## Construction et dérive des sommes
 

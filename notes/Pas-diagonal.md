@@ -54,7 +54,7 @@ R_N\le (2/\tau_N+\tau_N^{-2})R_N+(1/2+o(1))\tau_N^{-2},
 \qquad \limsup_N\sqrt N\thinspace R_N\le\frac{1}{2\theta^2}.
 $$
 
-En particulier $r_n\to0$ et l'énergie des restes sur $I_j=[2^j,2^{j+1})\cap\mathbb N$ a une limite supérieure au plus $\log(2)/(4\theta^4)$. Or la borne de Hankel est $1/(3\theta^4)$ pour une base transcendante, et $3\log2<4$. Donc $\theta$ est algébrique. Le théorème de Pisot puis la classification des multiplicateurs donnent la décroissance géométrique de $r_n$. Réciproquement, si $r_n=O(\rho^n)$, (1) et $t_n^2=O(\sqrt n)$ donnent $`e_{n,h_n}=O(\sqrt n\,\rho^n)\to0`$. [Preuve sur papier de la borne de Hankel](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) · [Kwapisz, théorèmes 1 et 2](https://doi.org/10.4153/CMB-2006-010-9)
+En particulier $r_n\to0$ et l'énergie des restes sur $I_j=[2^j,2^{j+1})\cap\mathbb N$ a une limite supérieure au plus $\log(2)/(4\theta^4)$. Or la borne de Hankel est $1/(3\theta^4)$ pour une base transcendante, et $3\log2<4$. Donc $\theta$ est algébrique. Le théorème de Pisot puis la classification des multiplicateurs donnent la décroissance géométrique de $r_n$. Réciproquement, si $r_n=O(\rho^n)$, (1) et $t_n^2=O(\sqrt n)$ donnent $`e_{n,h_n}=O(\sqrt n\,\rho^n)\to0`$. [Preuve sur papier de la borne de Hankel](../Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) · [Kwapisz, théorèmes 1 et 2](https://doi.org/10.4153/CMB-2006-010-9)
 
 ## Énergie portée par les échecs
 

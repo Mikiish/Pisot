@@ -64,7 +64,7 @@ $$
 \le C_b\int_{J_N}|A_y(h)|^2\frac{dh}{h}+o(1).
 $$
 
-Ainsi, si $y\ne0$ et $b$ est transcendant, la borne de Hankel impose une limite supérieure strictement positive à ces intégrales de bloc, même lorsque la dérivée symétrique existe. Une disparition de l'énergie de bloc suffit à écarter la convergence conditionnelle. [Preuve de la borne de Hankel](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)
+Ainsi, si $y\ne0$ et $b$ est transcendant, la borne de Hankel impose une limite supérieure strictement positive à ces intégrales de bloc, même lorsque la dérivée symétrique existe. Une disparition de l'énergie de bloc suffit à écarter la convergence conditionnelle. [Preuve de la borne de Hankel](../Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)
 
 La lacunarité seule permet de tester la limite de cette approche. Prenons les coefficients abstraits $s_n=(-1)^n/\sqrt{n+1}$ et le signal impair $`G(h)=-\sum_n b^{-n}s_n\sin(b^nh)`$. Les mêmes calculs donnent une dérivée finie en zéro et une intégrale d'oscillation infinie puisque $`\sum_n s_n^2=\infty`$. Pour conclure à la non-existence dans notre problème, il faut exploiter que les coefficients réels étudiés sont précisément $\chi^n\sin(yb^n)$.
 

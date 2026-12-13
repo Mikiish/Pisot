@@ -59,4 +59,4 @@ M_\theta=\bigcup_{N\ge0}\theta^{-N}\frac{1}{p'(\theta)}\mathbb Z[\theta],
 \qquad \mathrm{rg}M_\theta=[\mathbb Q(\theta):\mathbb Q].
 $$
 
-Le critère à deux éléments indépendants reconnaît l'existence d'une orbite à restes tendant vers zéro à partir d'une suite d'entiers. Il laisse ouverte l'existence d'une telle orbite pour une base transcendante et la convergence de la série signée à l'ordonnée correspondante. La construction avec marge divergente et ce critère sont des preuves sur papier. [Kwapisz, *A Dynamical Proof of Pisot's Theorem*, théorèmes 1 et 2](https://doi.org/10.4153/CMB-2006-010-9) · [Cadre de la recherche](Recherche.md)
+Le critère à deux éléments indépendants reconnaît l'existence d'une orbite à restes tendant vers zéro à partir d'une suite d'entiers. Il laisse ouverte l'existence d'une telle orbite pour une base transcendante et la convergence de la série signée à l'ordonnée correspondante. La construction avec marge divergente et ce critère sont des preuves sur papier. [Kwapisz, *A Dynamical Proof of Pisot's Theorem*, théorèmes 1 et 2](https://doi.org/10.4153/CMB-2006-010-9) · [Cadre de la recherche](../Recherche.md)

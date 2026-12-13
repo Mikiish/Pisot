@@ -10,7 +10,7 @@ On étudie les sommes partielles dans l'ordre naturel. On note $D$ le domaine de
 
 **État de la recherche.** On connaît entièrement $D_{\mathrm{abs}}$. Pour toute abscisse algébrique, les deux domaines coïncident. L'égalité $D=D_{\mathrm{abs}}$ reste ouverte dans le cas général. Un contre-exemple devrait avoir $|x|>1$ transcendant et $y\ne 0$.
 
-[Recherche.md](notes/Recherche.md) sert de point d’entrée aux [notes de recherche](notes/). On y trouve les énoncés détaillés, les références bibliographiques et les liens vers les démonstrations.
+[Recherche.md](Recherche.md) sert de point d’entrée aux [notes de recherche](notes/). On y trouve les énoncés détaillés, les références bibliographiques et les liens vers les démonstrations.
 
 Le dossier [src/](src/) regroupe les preuves Lean et les programmes de vérification en Python et JavaScript. Les commandes du README et des notes se lancent depuis la racine du dépôt.
 
@@ -22,7 +22,7 @@ Le dossier [src/](src/) regroupe les preuves Lean et les programmes de vérifica
 
 Pour $|x|>1$ et $y\ne0$, posons $\theta=|x|$ et $\lambda=y/\pi$. Un **nombre de Pisot** est un entier algébrique réel strictement supérieur à $1$ dont tous les autres conjugués ont un module strictement inférieur à $1$.
 
-D'après les [résultats publiés sur les nombres de Pisot](notes/Recherche.md#théorèmes-publiés), la série converge absolument si et seulement si $\theta$ est un nombre de Pisot et $\lambda$ appartient à l'ensemble suivant, où $P$ désigne le polynôme minimal unitaire de $\theta$.
+D'après les [résultats publiés sur les nombres de Pisot](Recherche.md#théorèmes-publiés), la série converge absolument si et seulement si $\theta$ est un nombre de Pisot et $\lambda$ appartient à l'ensemble suivant, où $P$ désigne le polynôme minimal unitaire de $\theta$.
 
 $$
 M_\theta
@@ -44,7 +44,7 @@ $$
 
 Une convergence conditionnelle réfuterait donc la conjecture. La réciproque reste ouverte.
 
-Le [critère quadratique de Pisot](notes/Recherche.md#théorèmes-publiés) explique pourquoi on étudie les carrés des termes. Si $`\sum_n s_n^2`$ est finie, alors $`\sum_n r_n^2`$ l'est aussi, car $`2|r_n|\le |s_n|`$. La base est alors de Pisot et les restes décroissent géométriquement. Pour établir $D=D_{\mathrm{abs}}$, il suffit donc de déduire la sommabilité des carrés de la convergence des sommes signées.
+Le [critère quadratique de Pisot](Recherche.md#théorèmes-publiés) explique pourquoi on étudie les carrés des termes. Si $`\sum_n s_n^2`$ est finie, alors $`\sum_n r_n^2`$ l'est aussi, car $`2|r_n|\le |s_n|`$. La base est alors de Pisot et les restes décroissent géométriquement. Pour établir $D=D_{\mathrm{abs}}$, il suffit donc de déduire la sommabilité des carrés de la convergence des sommes signées.
 
 ## Avancées du projet
 
@@ -59,7 +59,7 @@ $$
 \ge \frac{2000\pi^2}{5387\theta^4}.
 $$
 
-Si la série converge, le critère de Cauchy impose que la somme sur chaque intervalle de signe constant devienne petite. Pour conserver autant d'énergie, le nombre de [changements de signe par bloc](notes/Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) doit donc être non borné.
+Si la série converge, le critère de Cauchy impose que la somme sur chaque intervalle de signe constant devienne petite. Pour conserver autant d'énergie, le nombre de [changements de signe par bloc](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe) doit donc être non borné.
 
 ### Une sous-série qui détecte la convergence absolue
 
@@ -88,7 +88,7 @@ python3 src/verifier_decalages_innovations_boyd.py
 
 ## Vérification dans Lean
 
-[Pisot.lean](src/Pisot.lean) formalise notamment la convergence absolue pour $|x|<1$, la convergence vers zéro de l'erreur d'arrondi $I_n$ pour une orbite à restes tendant vers zéro et un [critère de convergence à une autre ordonnée](notes/Recherche.md#construction-à-une-autre-ordonnée). La [liste des résultats formalisés](notes/Recherche.md#résultats-vérifiés-par-lean) précise quelles étapes des démonstrations sont vérifiées dans Lean.
+[Pisot.lean](src/Pisot.lean) formalise notamment la convergence absolue pour $|x|<1$, la convergence vers zéro de l'erreur d'arrondi $I_n$ pour une orbite à restes tendant vers zéro et un [critère de convergence à une autre ordonnée](Recherche.md#construction-à-une-autre-ordonnée). La [liste des résultats formalisés](Recherche.md#résultats-vérifiés-par-lean) précise quelles étapes des démonstrations sont vérifiées dans Lean.
 
 Sous Linux x86_64, lancer [Installer-Lean.sh](Installer-Lean.sh) depuis la racine du dépôt avec Bash, Git, curl, tar et zstd disponibles.
 

@@ -6,7 +6,7 @@ $$
 B=\limsup_{j\to\infty}\sum_{2^j\le n<2^{j+1}}r_n^2.
 $$
 
-En pondérant séparément les lignes et les colonnes d'un déterminant entier, on améliore la constante $1/3$ dans $B\ge 1/(3\theta^4)$. L'argument qui suit est sur papier. Le critère de Kronecker donne une infinité de tailles $m$ avec $`\det(a_{i+j})_{i,j<m}\ne0`$, puisque la génératrice des $a_n$ a un pôle en $1/\theta$ et ne peut être rationnelle sur $\mathbb Q$. [Critère de Kronecker, théorème 1](https://people.math.ethz.ch/~airibar/Polya_Carlson.pdf#page=2) · [Borne dyadique initiale](Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)
+En pondérant séparément les lignes et les colonnes d'un déterminant entier, on améliore la constante $1/3$ dans $B\ge 1/(3\theta^4)$. L'argument qui suit est sur papier. Le critère de Kronecker donne une infinité de tailles $m$ avec $`\det(a_{i+j})_{i,j<m}\ne0`$, puisque la génératrice des $a_n$ a un pôle en $1/\theta$ et ne peut être rationnelle sur $\mathbb Q$. [Critère de Kronecker, théorème 1](https://people.math.ethz.ch/~airibar/Polya_Carlson.pdf#page=2) · [Borne dyadique initiale](../Recherche.md#énergie-sur-les-blocs-dyadiques-et-changements-de-signe)
 
 ## Choix des poids
 

@@ -70,7 +70,7 @@ $$
       \left(\frac{\Vert R_m\Vert_F^2}{m-t}\right)^{(m-t)/2}.
 $$
 
-Après extraction de la puissance $2/(m-t)$, la limite inférieure de $`\|R_m\|_F^2/m`$ à ces tailles est au moins $`\prod_l\beta_l^{-4}`$. Le poids de $|e_n|^2$ dans $`\|R_m\|_F^2`$ est $\max(0,\min(n+1,2m-1-n))$. Pour $K\le m<2K$, $K$ puissance de deux, la somme des maxima de ce poids sur les blocs dyadiques sous $K$ est au plus $2K$, le maximum sur $[K,2K)$ est au plus $m$, et celui sur $[2K,4K)$ au plus $2m-2K$. Leur somme est au plus $3m$. Chaque terme fixé a un poids $O(1)$. Cela donne (1). [Argument à un seul pôle](Recherche.md#question-ouverte-du-projet)
+Après extraction de la puissance $2/(m-t)$, la limite inférieure de $`\|R_m\|_F^2/m`$ à ces tailles est au moins $`\prod_l\beta_l^{-4}`$. Le poids de $|e_n|^2$ dans $`\|R_m\|_F^2`$ est $\max(0,\min(n+1,2m-1-n))$. Pour $K\le m<2K$, $K$ puissance de deux, la somme des maxima de ce poids sur les blocs dyadiques sous $K$ est au plus $2K$, le maximum sur $[K,2K)$ est au plus $m$, et celui sur $[2K,4K)$ au plus $2m-2K$. Leur somme est au plus $3m$. Chaque terme fixé a un poids $O(1)$. Cela donne (1). [Argument à un seul pôle](../Recherche.md#question-ouverte-du-projet)
 
 **Application aux sinus.** Soient $x=\chi\theta$, $\chi=\pm1$, $y=\pi\lambda$ et $v_n=\sin(2yx^n)$. Pour deux couples distincts $(p,i),(q,j)$, $p,q\ge1$, $i,j\ge0$, et tout $\varepsilon=\pm1$,
 
