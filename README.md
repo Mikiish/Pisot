@@ -15,7 +15,7 @@ On étudie les sommes partielles dans l'ordre naturel. On note $D$ le domaine de
 ## Les cas résolus
 
 - Si $y=0$, tous les termes sont nuls.
-- Si $|x|<1$, la série converge absolument pour tout $y$, car $|\sin(yx^n)|\le |y|\,|x|^n$.
+- Si $|x|<1$, la série converge absolument pour tout $y$, car $`|\sin(yx^n)|\le |y|\,|x|^n`$.
 - Si $x=\pm1$, la série converge exactement pour $y\in\pi\mathbb Z$. Tous ses termes sont alors nuls.
 
 Pour $|x|>1$ et $y\ne0$, posons $\theta=|x|$ et $\lambda=y/\pi$. Un **nombre de Pisot** est un entier algébrique réel strictement supérieur à $1$ dont tous les autres conjugués ont un module strictement inférieur à $1$.
@@ -24,14 +24,14 @@ D'après les [résultats publiés sur les nombres de Pisot](Recherche.md#théor�
 
 $$
 M_\theta
-=\bigcup_{N\ge0}\frac{\theta^{-N}}{P'(\theta)}\,\mathbb Z[\theta].
+=\bigcup_{N\ge0}\frac{\theta^{-N}}{P'(\theta)}\thinspace\mathbb Z[\theta].
 $$
 
 Par exemple, pour $x=2$, on retrouve les ordonnées $y=\pi m/2^N$ avec $m\in\mathbb Z$ et $N\ge0$. À partir du rang $N$, chaque terme est nul.
 
 ## Deux questions distinctes
 
-Écrivons $\lambda\theta^n=a_n+r_n$, où $a_n$ est un entier le plus proche de $\lambda\theta^n$. Notons $\chi$ le signe de $x$. On a alors
+Écrivons $`\lambda\theta^n=a_n+r_n`$, où $a_n$ est un entier le plus proche de $\lambda\theta^n$. Notons $\chi$ le signe de $x$. On a alors
 
 $$
 s_n=\sin(yx^n)=\chi^n(-1)^{a_n}\sin(\pi r_n).
@@ -42,7 +42,7 @@ $$
 
 Une convergence conditionnelle réfuterait donc la conjecture. La réciproque reste ouverte.
 
-Le [critère quadratique de Pisot](Recherche.md#théorèmes-publiés) explique pourquoi on étudie les carrés des termes. Si $\sum_n s_n^2$ est finie, alors $\sum_n r_n^2$ l'est aussi, car $2|r_n|\le |s_n|$. La base est alors de Pisot et les restes décroissent géométriquement. Pour établir $D=D_{\mathrm{abs}}$, il suffit donc de déduire la sommabilité des carrés de la convergence des sommes signées.
+Le [critère quadratique de Pisot](Recherche.md#théorèmes-publiés) explique pourquoi on étudie les carrés des termes. Si $`\sum_n s_n^2`$ est finie, alors $`\sum_n r_n^2`$ l'est aussi, car $`2|r_n|\le |s_n|`$. La base est alors de Pisot et les restes décroissent géométriquement. Pour établir $D=D_{\mathrm{abs}}$, il suffit donc de déduire la sommabilité des carrés de la convergence des sommes signées.
 
 ## Avancées du projet
 
@@ -76,9 +76,9 @@ u_{n+2}=\left\lfloor\frac{u_{n+1}^2}{u_n}+\frac12\right\rfloor,
 \qquad I_n=u_{n+2}-\frac{u_{n+1}^2}{u_n}.
 $$
 
-Pour la suite $E(7,15)$ issue de $u_0=7$ et $u_1=15$, [la note sur les décalages](Germes-et-decalages.md) montre qu'il suffirait de trouver un pas fixe $t\ge1$ tel que $I_{n+t}-I_n\to0$ pour obtenir une orbite transcendante à restes tendant vers zéro.
+Pour la suite $E(7,15)$ issue de $u_0=7$ et $u_1=15$, [la note sur les décalages](Germes-et-decalages.md) montre qu'il suffirait de trouver un pas fixe $t\ge1$ tel que $`I_{n+t}-I_n\to0`$ pour obtenir une orbite transcendante à restes tendant vers zéro.
 
-**Calcul exact sur une plage finie.** Pour chacun des pas de $1$ à $32$, toute fenêtre de $16$ départs consécutifs dans $512\le n<16384$ contient au moins un indice tel que $|I_{n+t}-I_n|>1/4$. Ce calcul ne tranche pas la question de la limite. On peut le reproduire à la racine du dépôt avec le [script Python](verifier_decalages_innovations_boyd.py).
+**Calcul exact sur une plage finie.** Pour chacun des pas de $1$ à $32$, toute fenêtre de $16$ départs consécutifs dans $512\le n<16384$ contient au moins un indice tel que $`|I_{n+t}-I_n|>1/4`$. Ce calcul ne tranche pas la question de la limite. On peut le reproduire à la racine du dépôt avec le [script Python](verifier_decalages_innovations_boyd.py).
 
 ~~~sh
 python3 verifier_decalages_innovations_boyd.py
