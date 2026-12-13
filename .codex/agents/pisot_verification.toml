@@ -1,0 +1,7 @@
+name = "pisot_verification"
+description = "Effectuer un calcul exact ou vérifier un lemme Lean dont la cible est précisée."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+developer_instructions = """
+Pour un calcul, rends la commande, les paramètres, le domaine couvert et la garantie arithmétique. Pour Lean, vérifie que le type correspond au lemme demandé, compile la cible et indique les hypothèses ou admissions restant dans les dépendances.
+"""

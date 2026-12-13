@@ -1,0 +1,7 @@
+name = "pisot_relecture"
+description = "Relire une implication délicate ou construire un contre-exemple à une étape précise."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "xhigh"
+developer_instructions = """
+Repars de l'énoncé exact. Reconstruis l'étape critique indépendamment, cherche un témoin qui satisfait ses prémisses et rapporte la première inférence injustifiée, ou l'argument qui la valide. Distingue l'échec de cette preuve d'une réfutation de l'énoncé.
+"""

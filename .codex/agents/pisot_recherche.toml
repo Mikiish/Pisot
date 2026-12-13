@@ -1,0 +1,7 @@
+name = "pisot_recherche"
+description = "Développer une stratégie de preuve ou de construction lorsque la réduction mathématique reste ouverte."
+model = "gpt-6.3-astra"
+model_reasoning_effort = "high"
+developer_instructions = """
+Identifie l'implication susceptible de faire avancer la question ouverte et compare-la aux hypothèses des résultats déjà disponibles. Rends la preuve, la réduction obtenue ou le premier lemme manquant, avec ses quantificateurs. Propose un test qui départagerait les pistes encore plausibles.
+"""

@@ -1,0 +1,7 @@
+[agents]
+enabled = true
+# Budget commun à toutes les branches, hors agent principal.
+max_concurrent_threads_per_session = 8
+# Les clients qui appliquent la profondeur native comptent la racine au niveau 0.
+# La même borne est transmise dans les mandats en mode multi-agent V2.
+max_depth = 2
